@@ -1,0 +1,12 @@
+{
+    "editor.formatOnSave": true,
+    "python.analysis.typeCheckingMode": "basic",
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "files.exclude": {
+      "**/_pycache_": true,
+      "**/.venv": true
+    },
+    "python.defaultInterpreterPath": "${workspaceFolder}/api/venv/bin/python",
+    "python.terminal.activateEnvironment": true
+  }
+  
